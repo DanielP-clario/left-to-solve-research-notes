@@ -30,3 +30,16 @@ This archive distinguishes:
 The [independent Erdős #1052 H4 release](https://github.com/DanielP-clario/erdos-1052-h4/releases/tag/v1.0.0) is published separately; its ancestor had already been proved in the catalogue. It is not claimed as duplicate catalogue credit.
 
 See the individual PRs for the exact statements, authorship, certificates and verification. None of these links implies that the underlying open conjecture has been completely solved. This notebook is not a submission to the official checker.
+
+## Left to Solve desk records
+
+On 23 December 2026 the following retrospective research notes were accepted by the official desk and then read back from its board API under `DanielP-clario`. The associated reservations were released. These are **research notes, not proof submissions**.
+
+| Target | Official note ID |
+|---|---:|
+| [A109385.R1.H2](https://lefttosolve.com/p/oeis-a109385.R1.H2) | 3026582 |
+| [A348846](https://lefttosolve.com/p/oeis-a348846) | 3026591 |
+| [Unique Crystal Components](https://lefttosolve.com/p/Arxiv.1601.03081.crystals_components_unique) | 3026599 |
+| [A335654 (parent)](https://lefttosolve.com/p/oeis-a335654) | 3026611 |
+
+A049997 was not reserved: the desk refused the parent and identified H2 as reported solved in the literature ([prior result cited by the desk](https://annals.math.princeton.edu/2006/163-3/p05)), pending review. We did not bypass that restriction. The independent bibliographic finding remains documented in [A049997.md](notes/A049997.md).
