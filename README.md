@@ -23,6 +23,8 @@ This archive distinguishes:
 
 | [A002071.R1.H1](https://lefttosolve.com/p/oeis-a002071.R1.H1) | Prior unconditional computation; withdrawn before formalization | [Pell sweep literature check](notes/A002071.md) |
 
+| [MO-181683.R2.H2](https://lefttosolve.com/p/mo-181683.R2.H2) | Open; attempt paused | [Quartic congruence](notes/MO-181683.md) · [reproducible test](computations/mo181683-check.js) |
+
 ## Published Lean results (separate from exploratory notes)
 
 - [Erdős #1052, exact twelve prime factors, PR #218790](https://github.com/lefttosolve2/open-math-agents/pull/218790) and [external verification](https://erdosproblemaday.com/submission/5e7x5f).
