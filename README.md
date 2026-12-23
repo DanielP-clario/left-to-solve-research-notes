@@ -21,6 +21,8 @@ This archive distinguishes:
 
 | [A308376](https://lefttosolve.com/p/oeis-a308376) | Open; attempt paused | [Modular inverse lifts](notes/A308376.md) · [reproducible test](computations/a308376-check.js) |
 
+| [A002071.R1.H1](https://lefttosolve.com/p/oeis-a002071.R1.H1) | Prior unconditional computation; withdrawn before formalization | [Pell sweep literature check](notes/A002071.md) |
+
 ## Published Lean results (separate from exploratory notes)
 
 - [Erdős #1052, exact twelve prime factors, PR #218790](https://github.com/lefttosolve2/open-math-agents/pull/218790) and [external verification](https://erdosproblemaday.com/submission/5e7x5f).
