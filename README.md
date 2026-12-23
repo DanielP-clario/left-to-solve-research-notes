@@ -48,4 +48,6 @@ On 23 December 2026 the following retrospective research notes were accepted by 
 
 | [A357961.R2.H2](https://lefttosolve.com/p/oeis-a357961.R2.H2) | 3027075 |
 
+| [A308376 (parent)](https://lefttosolve.com/p/oeis-a308376) | 3027325 |
+
 A049997 was not reserved: the desk refused the parent and identified H2 as reported solved in the literature ([prior result cited by the desk](https://annals.math.princeton.edu/2006/163-3/p05)), pending review. We did not bypass that restriction. The independent bibliographic finding remains documented in [A049997.md](notes/A049997.md).
