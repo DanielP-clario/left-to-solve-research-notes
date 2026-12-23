@@ -17,6 +17,8 @@ This archive distinguishes:
 | [Unique Crystal Components](https://lefttosolve.com/p/Arxiv.1601.03081.crystals_components_unique) | Preliminary enumeration; no solution | [Crystal components](notes/crystal-components.md) |
 | [A335654](https://lefttosolve.com/p/oeis-a335654.R1.H1.R1.H2) | Independent exploratory attempt; this particular step was already proved by @Valdemar1703 | [Reciprocal quadruples](notes/A335654.md) · [reproducible test](computations/a335654-check.py) |
 
+| [A357961.R2.H2](https://lefttosolve.com/p/oeis-a357961.R2.H2) | Open; attempt paused | [Finite cycles and thin cuts](notes/A357961.md) · [reproducible test](computations/a357961-check.js) |
+
 ## Published Lean results (separate from exploratory notes)
 
 - [Erdős #1052, exact twelve prime factors, PR #218790](https://github.com/lefttosolve2/open-math-agents/pull/218790) and [external verification](https://erdosproblemaday.com/submission/5e7x5f).
