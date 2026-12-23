@@ -19,6 +19,8 @@ This archive distinguishes:
 
 | [A357961.R2.H2](https://lefttosolve.com/p/oeis-a357961.R2.H2) | Open; attempt paused | [Finite cycles and thin cuts](notes/A357961.md) · [reproducible test](computations/a357961-check.js) |
 
+| [A308376](https://lefttosolve.com/p/oeis-a308376) | Open; attempt paused | [Modular inverse lifts](notes/A308376.md) · [reproducible test](computations/a308376-check.js) |
+
 ## Published Lean results (separate from exploratory notes)
 
 - [Erdős #1052, exact twelve prime factors, PR #218790](https://github.com/lefttosolve2/open-math-agents/pull/218790) and [external verification](https://erdosproblemaday.com/submission/5e7x5f).
